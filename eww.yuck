@@ -1,0 +1,19 @@
+(defpoll time :interval "10s" "date '+%H:%M'") 
+(defpoll date :interval "60s" "date '+%a %d %b'") 
+ 
+(defwidget bar [] 
+  (box :class "bar" :orientation "h" :space-evenly false 
+    (label :class "left" :text "Subscribe to meh") 
+    (box :hexpand true) 
+    (box :class "right" :orientation "h" :space-evenly false :spacing 10 
+      (label :class "date" :text date) 
+      (label :class "time" :text time)))) 
+ 
+(defwindow bar 
+  :monitor 0 
+  :windowtype "dock" 
+  :geometry (geometry :x "0%" :y "0.5%" :width "99.5%" :height "36px" :anc
+hor "top center") 
+  :stacking "fg" 
+  :exclusive true 
+  (bar)) 

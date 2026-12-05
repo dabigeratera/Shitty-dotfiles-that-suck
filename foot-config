@@ -1,0 +1,18 @@
+[main] 
+font=Iosevka Fixed Medium Extended:size=11 
+pad=15x15 
+line-height=14 
+ 
+[colors-dark] 
+alpha=0.9 
+foreground=cdd6f4 
+background=010111 
+ 
+regular0=cdd6f4 
+regular1=cdd6f4 
+regular2=cdd6f4 
+regular3=cdd6f4 
+regular4=cdd6f4 
+regular5=cdd6f4 
+regular6=cdd6f4 
+regular7=cdd6f4

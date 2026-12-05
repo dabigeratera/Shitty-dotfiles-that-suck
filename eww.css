@@ -1,0 +1,20 @@
+* {
+  font-family: "Iosevka", monospace;
+  font-size: 13px;
+}
+
+.bar {
+  background-color: #111111;
+  color: #999999;
+  padding: 4px 12px;
+}
+
+.left {
+  color: #f8f8f8;
+  font-weight: bold;
+}
+
+
+.time {
+  color: #f8f8f8;
+}

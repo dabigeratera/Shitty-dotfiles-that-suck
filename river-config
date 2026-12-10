@@ -1,0 +1,20 @@
+#!/bin/sh
+
+pkill -x waybar 2>/dev/null || true
+pkill -x swaybg 2>/dev/null || true
+
+waybar &
+swaybg -m fill -i ~/Downloads/ &
+
+
+riverctl rule-add -app-id '*' float
+riverctl rule-add -title '*' float
+
+
+riverctl border-width 0
+riverctl border-color-focused 0x111111
+riverctl border-color-unfocused 0x111111
+
+riverctl map normal Alt P rofi -show drun
+riverctl map normal Alt Return spawn foot
+riverctl map normal Alt C close
